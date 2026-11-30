@@ -1,6 +1,6 @@
 # One Funny Line
 
-One line, 100 characters: my screen-time report has had enough and is taking legal action over my attention span — a setup with a personified accuser, a payoff that admits the accuser is right.
+One line, 98 characters (100 UTF-8 bytes): my screen-time report has had enough and is taking legal action over my attention span — a setup with a personified accuser, a payoff that admits the accuser is right.
 
 Run it with:
 
